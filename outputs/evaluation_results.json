@@ -1,0 +1,460 @@
+{
+  "detection_metrics": {
+    "mAP": 0.9211428571428572,
+    "mean_recall": 0.9776666666666667,
+    "iou_threshold": 0.5
+  },
+  "decode_metrics": null,
+  "per_image_results": {
+    "img201": {
+      "precision": 0.5,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 2,
+      "num_ground_truth": 1
+    },
+    "img202": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img203": {
+      "precision": 0.6,
+      "recall": 0.75,
+      "tp": 3,
+      "fp": 2,
+      "fn": 1,
+      "num_predictions": 5,
+      "num_ground_truth": 4
+    },
+    "img204": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 5,
+      "num_ground_truth": 5
+    },
+    "img205": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img206": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "num_predictions": 4,
+      "num_ground_truth": 5
+    },
+    "img207": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img208": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img209": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "num_predictions": 5,
+      "num_ground_truth": 6
+    },
+    "img210": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "tp": 6,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 7,
+      "num_ground_truth": 6
+    },
+    "img211": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img212": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img213": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img214": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "tp": 5,
+      "fp": 0,
+      "fn": 1,
+      "num_predictions": 5,
+      "num_ground_truth": 6
+    },
+    "img215": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img216": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img217": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img218": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 5,
+      "num_ground_truth": 5
+    },
+    "img219": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 2,
+      "num_ground_truth": 2
+    },
+    "img220": {
+      "precision": 0.6666666666666666,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 2,
+      "fn": 0,
+      "num_predictions": 6,
+      "num_ground_truth": 4
+    },
+    "img221": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img222": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img223": {
+      "precision": 0.3333333333333333,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 2,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 1
+    },
+    "img224": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img225": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img226": {
+      "precision": 0.6,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 2,
+      "fn": 0,
+      "num_predictions": 5,
+      "num_ground_truth": 3
+    },
+    "img227": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img228": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img229": {
+      "precision": 1.0,
+      "recall": 0.6666666666666666,
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "num_predictions": 2,
+      "num_ground_truth": 3
+    },
+    "img230": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img231": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img232": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img233": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img234": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img235": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img236": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img237": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 5,
+      "num_ground_truth": 5
+    },
+    "img238": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img239": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img240": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img241": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 5,
+      "num_ground_truth": 5
+    },
+    "img242": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 2,
+      "num_ground_truth": 2
+    },
+    "img243": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 1,
+      "num_ground_truth": 1
+    },
+    "img244": {
+      "precision": 0.75,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 1,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 3
+    },
+    "img245": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img246": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img247": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img248": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    },
+    "img249": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 4,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 4,
+      "num_ground_truth": 4
+    },
+    "img250": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "num_predictions": 3,
+      "num_ground_truth": 3
+    }
+  }
+}
